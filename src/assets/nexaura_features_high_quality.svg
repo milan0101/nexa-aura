@@ -1,0 +1,42 @@
+<svg width="1872" height="460" viewBox="0 0 1872 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1872" height="460" fill="#FCFBFA"/>
+
+<!-- Divider Lines -->
+<line x1="468" y1="85" x2="468" y2="375" stroke="#EAE6E1" stroke-width="2"/>
+<line x1="936" y1="85" x2="936" y2="375" stroke="#EAE6E1" stroke-width="2"/>
+<line x1="1404" y1="85" x2="1404" y2="375" stroke="#EAE6E1" stroke-width="2"/>
+
+<!-- Section 1 -->
+<circle cx="234" cy="100" r="42" fill="#F5F1EC"/>
+<rect x="212" y="80" width="44" height="40" rx="8" stroke="#6B4226" stroke-width="4"/>
+<polygon points="228,90 228,110 244,100" fill="#6B4226"/>
+<text x="130" y="180" font-family="Arial" font-size="34" font-weight="700" fill="#111111">Video-first discovery</text>
+<text x="130" y="235" font-family="Arial" font-size="24" fill="#444444">Experience products through</text>
+<text x="130" y="275" font-family="Arial" font-size="24" fill="#444444">short videos, reels and real</text>
+<text x="130" y="315" font-family="Arial" font-size="24" fill="#444444">creator stories.</text>
+
+<!-- Section 2 -->
+<circle cx="702" cy="100" r="42" fill="#F5F1EC"/>
+<polygon points="702,74 730,92 718,124 686,124 674,92" stroke="#6B4226" stroke-width="4" fill="none"/>
+<text x="575" y="180" font-family="Arial" font-size="34" font-weight="700" fill="#111111">Unique &amp; authentic</text>
+<text x="575" y="235" font-family="Arial" font-size="24" fill="#444444">Curated products from</text>
+<text x="575" y="275" font-family="Arial" font-size="24" fill="#444444">independent creators and</text>
+<text x="575" y="315" font-family="Arial" font-size="24" fill="#444444">emerging brands.</text>
+
+<!-- Section 3 -->
+<circle cx="1170" cy="100" r="42" fill="#F5F1EC"/>
+<path d="M1170 125C1130 100 1145 65 1170 82C1195 65 1210 100 1170 125Z" stroke="#6B4226" stroke-width="4" fill="none"/>
+<text x="1085" y="180" font-family="Arial" font-size="34" font-weight="700" fill="#111111">Support creators</text>
+<text x="1085" y="235" font-family="Arial" font-size="24" fill="#444444">Every purchase helps</text>
+<text x="1085" y="275" font-family="Arial" font-size="24" fill="#444444">creators grow and keeps</text>
+<text x="1085" y="315" font-family="Arial" font-size="24" fill="#444444">creativity alive.</text>
+
+<!-- Section 4 -->
+<circle cx="1638" cy="100" r="42" fill="#F5F1EC"/>
+<path d="M1638 76 L1643 92 L1659 97 L1643 102 L1638 118 L1633 102 L1617 97 L1633 92 Z" fill="#6B4226"/>
+<text x="1515" y="180" font-family="Arial" font-size="34" font-weight="700" fill="#111111">Curated for you</text>
+<text x="1515" y="235" font-family="Arial" font-size="24" fill="#444444">Smart discovery that brings</text>
+<text x="1515" y="275" font-family="Arial" font-size="24" fill="#444444">you products you’ll</text>
+<text x="1515" y="315" font-family="Arial" font-size="24" fill="#444444">actually love.</text>
+
+</svg>

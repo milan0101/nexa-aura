@@ -1,0 +1,98 @@
+<svg width="300" height="600" viewBox="0 0 300 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Phone Body -->
+  <rect width="300" height="600" fill="#0F0F12" rx="40" filter="url(#shadow)"/>
+
+  <!-- Notch -->
+  <rect x="85" y="12" width="130" height="28" rx="14" fill="#0F0F12"/>
+  <rect x="95" y="16" width="110" height="20" rx="10" fill="#1A1A1E"/>
+
+  <!-- Screen -->
+  <rect x="12" y="48" width="276" height="552" fill="#FAFAF8" rx="36"/>
+
+  <!-- Status Bar Background -->
+  <rect x="12" y="48" width="276" height="28" fill="#FAFAF8" rx="36"/>
+
+  <!-- Time and Status Icons -->
+  <text x="28" y="66" font-size="12" font-weight="600" fill="#1B1B1E" font-family="system-ui">9:41</text>
+
+  <!-- Status indicators on right -->
+  <rect x="248" y="56" width="24" height="10" rx="4" fill="#1B1B1E" opacity="0.6"/>
+  <circle cx="262" cy="61" r="1.5" fill="#FFFFFF"/>
+  <circle cx="270" cy="61" r="1.5" fill="#FFFFFF"/>
+
+  <!-- App Header -->
+  <rect x="24" y="84" width="252" height="40" fill="#FFFFFF" rx="12"/>
+  <text x="36" y="108" font-size="16" font-weight="700" fill="#1B1B1E" font-family="system-ui">Nexaura</text>
+
+  <!-- Search Bar -->
+  <rect x="24" y="138" width="252" height="40" fill="#F5F5F3" rx="12" stroke="#E5E5E0" stroke-width="0.5"/>
+  <circle cx="36" cy="158" r="5" fill="none" stroke="#BBA898" stroke-width="1.5"/>
+  <text x="50" y="162" font-size="12" fill="#BBA898" font-family="system-ui">Search</text>
+
+  <!-- Category Pills -->
+  <rect x="24" y="194" width="56" height="28" fill="#996C23" rx="14"/>
+  <text x="42" y="214" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle" font-family="system-ui">For You</text>
+
+  <rect x="92" y="194" width="58" height="28" fill="#F5F5F3" rx="14" stroke="#E5E5E0" stroke-width="1"/>
+  <text x="121" y="214" font-size="11" font-weight="600" fill="#6A6A6A" text-anchor="middle" font-family="system-ui">Fashion</text>
+
+  <rect x="162" y="194" width="56" height="28" fill="#F5F5F3" rx="14" stroke="#E5E5E0" stroke-width="1"/>
+  <text x="190" y="214" font-size="11" font-weight="600" fill="#6A6A6A" text-anchor="middle" font-family="system-ui">Beauty</text>
+
+  <!-- Featured Product Card -->
+  <rect x="24" y="238" width="252" height="128" fill="#E8D4C0" rx="14"/>
+
+  <!-- Product Image Placeholder -->
+  <rect x="24" y="238" width="252" height="75" fill="#D4C4B0" rx="14"/>
+
+  <!-- Product Info -->
+  <text x="36" y="328" font-size="13" font-weight="700" fill="#2B2B2B" font-family="system-ui">Minimal Table Lamp</text>
+  <text x="36" y="348" font-size="12" font-weight="600" fill="#2B2B2B" font-family="system-ui">₹1,299</text>
+
+  <!-- Like Button -->
+  <circle cx="264" cy="260" r="18" fill="#FFFFFF" stroke="#E5E5E0" stroke-width="1"/>
+  <text x="264" y="267" font-size="14" text-anchor="middle" fill="#E8847A" font-family="system-ui">♡</text>
+
+  <!-- Product Grid Row -->
+  <!-- Product 1 -->
+  <rect x="24" y="382" width="120" height="100" fill="#FFFFFF" rx="12" stroke="#E5E5E0" stroke-width="1"/>
+  <rect x="24" y="382" width="120" height="60" fill="#D4C4B0" rx="12"/>
+  <text x="36" y="454" font-size="11" font-weight="600" fill="#2B2B2B" font-family="system-ui">Wireless</text>
+  <text x="36" y="468" font-size="10" fill="#999999" font-family="system-ui">Headphones</text>
+  <text x="36" y="484" font-size="11" font-weight="700" fill="#2B2B2B" font-family="system-ui">₹2,499</text>
+
+  <!-- Product 2 -->
+  <rect x="156" y="382" width="120" height="100" fill="#FFFFFF" rx="12" stroke="#E5E5E0" stroke-width="1"/>
+  <rect x="156" y="382" width="120" height="60" fill="#C9B5A3" rx="12"/>
+  <text x="168" y="454" font-size="11" font-weight="600" fill="#2B2B2B" font-family="system-ui">Ceramic Mug</text>
+  <text x="168" y="468" font-size="10" fill="#999999" font-family="system-ui">Handmade</text>
+  <text x="168" y="484" font-size="11" font-weight="700" fill="#2B2B2B" font-family="system-ui">₹699</text>
+
+  <!-- Bottom Navigation -->
+  <rect x="24" y="500" width="252" height="60" fill="#FAFAF8" stroke-top="1px solid #E5E5E0"/>
+
+  <!-- Nav Items -->
+  <!-- Home -->
+  <circle cx="48" cy="530" r="8" fill="#996C23"/>
+  <text x="48" y="534" font-size="12" text-anchor="middle" fill="#FFFFFF" font-family="system-ui">⌂</text>
+
+  <!-- Search -->
+  <circle cx="114" cy="530" r="6" fill="none" stroke="#D4D4D0" stroke-width="1.5"/>
+  <text x="114" y="533" font-size="10" text-anchor="middle" fill="#999999" font-family="system-ui">🔍</text>
+
+  <!-- Plus -->
+  <circle cx="150" cy="530" r="7" fill="#F0F0F0" stroke="#E5E5E0" stroke-width="1"/>
+  <text x="150" y="534" font-size="12" text-anchor="middle" fill="#999999" font-family="system-ui">+</text>
+
+  <!-- Heart -->
+  <text x="216" y="534" font-size="12" text-anchor="middle" fill="#D4D4D0" font-family="system-ui">♡</text>
+
+  <!-- User -->
+  <text x="252" y="534" font-size="12" text-anchor="middle" fill="#D4D4D0" font-family="system-ui">👤</text>
+</svg>
