@@ -11,17 +11,20 @@
     --color-primary-200: 227 214 206;
     --color-primary-300: 203 183 169;
     --color-primary-400: 154 115 92;
-    --color-primary-500: 106 59 32;
-    --color-primary-600: 95 53 29;
-    --color-primary-700: 85 47 26;
+    --color-primary-500: 139 79 38;
+    /* #8B4F26 */
+    --color-primary-600: 124 68 33;
+    /* darker */
+    --color-primary-700: 111 62 29;
+    /* #6F3E1D */
     --color-primary-800: 66 36 19;
     --color-primary-900: 42 23 12;
 
     --color-neutral-0: 255 255 255;
     --color-neutral-50: 255 255 255;
-    --color-neutral-100: 252 251 250;
-    --color-neutral-200: 248 245 243;
-    --color-neutral-300: 239 232 227;
+    --color-neutral-100: 250 247 243;
+    --color-neutral-200: 245 240 235;
+    --color-neutral-300: 232 223 215;
     --color-neutral-400: 216 203 195;
     --color-neutral-500: 154 142 135;
     --color-neutral-600: 94 89 86;
@@ -51,9 +54,9 @@
     --color-cream-subtle: 248 245 243;
     --color-cream-muted: 239 232 227;
 
-    --color-ink: 7 8 8;
-    --color-ink-secondary: 7 8 8;
-    --color-ink-muted: 94 89 86;
+    --color-ink: 26 26 26;
+    --color-ink-secondary: 26 26 26;
+    --color-ink-muted: 102 102 102;
     --color-ink-faint: 154 142 135;
     --color-ink-ghost: 154 142 135;
 
@@ -78,9 +81,10 @@
     --color-text-inverse: var(--color-neutral-0);
     --color-text-inverse-muted: var(--color-primary-100);
 
-    --shadow-brand: 106 59 32;
+    --shadow-brand: 139 79 38;
     --color-scrollbar-track: var(--color-background-muted);
     --color-scrollbar-thumb: var(--color-brand);
+
   }
 
   *,
@@ -94,7 +98,7 @@
   }
 
   body {
-    margin: theme('spacing.0');
+    /* margin: theme('spacing.0');
     min-width: theme('spacing.80');
     max-width: 1280px;
     margin-left: auto;
@@ -103,7 +107,10 @@
     color: rgb(var(--color-text));
     font-family: theme('fontFamily.primary');
     -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
+    -moz-osx-font-smoothing: grayscale; */
+     margin: 0;
+  background: rgb(var(--color-background));
+  color: rgb(var(--color-text));
   }
 
   #root {
